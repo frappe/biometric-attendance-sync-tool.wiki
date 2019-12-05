@@ -1,4 +1,4 @@
-To run the script on a regularly you have the following options:
+To run this script regularly you have the following options:
 
 For Linux:
 - Option 1. You can set a Cron job or something and call the main function using `python -c 'from push_to_erpnext import main; print main()'`
