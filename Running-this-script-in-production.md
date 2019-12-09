@@ -1,7 +1,7 @@
 To run this script regularly you have the following options:
 
 For Linux:
-- Option 1. You can set a Cron job or something and call the main function using `python -c 'from push_to_erpnext import main; print main()'`
+- Option 1. You can set a Cron job or something and call the main function using `python -c 'from push_to_erpnext import main; main()'`
 - Option 2. You can set up 'push_to_erpnext.py' as a service using Systemd. Please refer to this [link](https://tecadmin.net/setup-autorun-python-script-using-systemd/).
 
 For Windows:
