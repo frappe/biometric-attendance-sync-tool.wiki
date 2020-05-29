@@ -1,3 +1,6 @@
+> Note: this wiki page is not updated anymore and some portions of it may be outdated. Please refer to [this ERPNext documentation](https://docs.erpnext.com/docs/user/manual/en/setting-up/articles/integrating-erpnext-with-biometric-attendance-devices) page for updated information.
+
+
 Currently "[Auto Attendance](https://erpnext.com/docs/user/manual/en/human-resources/auto-attendance)" in ERPNext helps mark attendance based on IN/OUT logs of employees. These IN/OUT logs are stored in "Employee Checkin" Doctype. You can then setup the [Shift Type](https://erpnext.com/docs/user/manual/en/human-resources/shift-management#24-enable-auto-attendance) and assign the shift to employees in order to enable the Auto Attendance.
 
 The Check-in/Check-out Logs from a Biometric Device is also a type of IN/OUT logs of employees... 
