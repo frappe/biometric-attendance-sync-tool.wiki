@@ -1,4 +1,4 @@
-# Biometric Attendance Sync Tool Wiki
+# Biometric Attendance Sync Tool
 
 The tool is cross-platform by nature but we've made wrappers for Windows services so that they can be installed with relative ease.
 
