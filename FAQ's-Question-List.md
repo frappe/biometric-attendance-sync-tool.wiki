@@ -18,13 +18,3 @@ Devices that fall under this category are as follows:
 - Why not directly add device support to ERPNext directly rather than leaving the integration up to the end-user/implementor?
 - what is the use of last_sync_timestamp in shift type?
 
-
-note:
-- places of a shortfall for this repo:
-  - sure shot way to set up this script to autorun in Linux
-    - currently, you can either set it up as cronjob or a systemd service, but there is no docs to help you do it
-  - any way at all to run it as a service on windows
-    - the current method is unreliable and hasn't worked as expected in most cases
-
-- Given the above note, what works in this script? why does this script exist?
-
