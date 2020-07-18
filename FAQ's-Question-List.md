@@ -1,0 +1,1 @@
+Moved over to [Frequently asked questions (FAQs) Related to this sync tool and ERPNext attendance integration in general](Frequently-asked-questions-(Related-to-this-sync-tool-and-ERPNext-attendance-integration-in-general))
